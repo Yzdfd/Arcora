@@ -1,0 +1,52 @@
+name: arcora
+description: Arcora - aplikasi manajemen keuangan dan operasional bengkel las.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  supabase_flutter: ^2.8.0       # backend: Auth + Database + Edge Function
+  flutter_riverpod: ^2.6.1       # state management
+  go_router: ^14.6.2             # navigasi deklaratif + guard login
+  fl_chart: ^0.69.0              # grafik batang & donut
+  intl: any                      # format rupiah & tanggal (versi mengikuti flutter_localizations)
+  google_fonts: ^6.2.1           # font Poppins sesuai desain
+  url_launcher: ^6.3.1           # membuka WhatsApp (Opsi A PRD)
+  shared_preferences: ^2.3.2     # menyimpan pilihan tema terang/gelap
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+
+# Splash bawaan sistem (tampil sebelum Flutter siap). Jalankan:
+#   dart run flutter_native_splash:create
+# Dilanjutkan splash animasi di dalam aplikasi (SplashScreen).
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/logo.png
+  color_dark: "#14161C"
+  image_dark: assets/images/logo.png
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/logo.png
+    color_dark: "#14161C"
+    image_dark: assets/images/logo.png
